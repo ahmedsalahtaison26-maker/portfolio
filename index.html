@@ -4,54 +4,94 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Ahmed Salah | UI/UX Designer</title>
-<meta name="description" content="UI/UX designer focused on mobile apps and Arabic RTL interfaces. Portfolio of case studies and projects."/>
+<meta name="description" content="UI/UX designer for mobile apps and Arabic RTL interfaces. Interfaces designed in layers."/>
 <meta property="og:title" content="Ahmed Salah | UI/UX Designer"/>
-<meta property="og:description" content="Mobile apps and Arabic RTL interfaces, designed in Figma."/>
+<meta property="og:description" content="Interfaces designed in layers. Mobile apps and Arabic RTL, designed in Figma."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
-  <script type="module" crossorigin src="./assets/index-COHgDTmB.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DzJvkhqq.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Cairo:wght@500;700&display=swap" rel="stylesheet"/>
+  <script type="module" crossorigin src="./assets/index-BYgrTPX9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Mg12ThXn.css">
 </head>
 <body>
+<div class="grid-bg"></div>
 <canvas id="bg" aria-hidden="true"></canvas>
-<div class="cursor" id="cursor"></div>
-<header class="nav">
-  <a href="#top" class="logo">AS<span>.</span></a>
-  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="cursor" id="cursor"><i></i></div>
+
+<div class="intro" id="intro">
+  <div class="intro-box"><div class="intro-bar"><i id="intro-fill"></i></div><div class="intro-num" id="intro-num">00</div><div class="intro-sub" id="intro-sub">Wireframe</div></div>
+</div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo"><span>A</span>S</a>
+  <nav><a href="#home">Home</a><a href="#layers">Layers</a><a href="#mirror">RTL</a><a href="#work">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <a class="pill" href="#contact">Hire me</a>
 </header>
-<main id="top">
-  <section class="hero">
-    <p class="eyebrow reveal">UI/UX Designer · Mobile apps · Arabic RTL</p>
-    <h1 class="reveal">Ahmed<br/>Salah<span class="dot">.</span></h1>
-    <p class="lead reveal">I design clear, human interfaces for mobile apps, with a focus on Arabic right-to-left experiences.</p>
-    <div class="cta reveal"><a class="btn" href="#work">View work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
-    <div class="scroll">scroll</div>
-  </section>
 
-  <section id="work" class="section">
-    <h2 class="reveal">Selected work</h2>
-    <div class="grid" id="projects"></div>
-  </section>
-
-  <section id="about" class="section about">
-    <h2 class="reveal">About</h2>
-    <div class="about-grid">
-      <p class="reveal big">I started in sport, 13 years of basketball and a first-grade referee badge, and moved into design because I like making complicated things feel simple.</p>
-      <ul class="facts reveal" id="facts"></ul>
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="hi">Hi, I am</p>
+      <h1 class="name">Ahmed <b>Salah</b></h1>
+      <p class="role"><span id="typed"></span><i class="caret"></i></p>
+      <div class="socials" id="socials"></div>
+      <div class="cta"><a class="btn" href="#contact">Hire me</a><a class="btn ghost" href="#work">See projects</a></div>
     </div>
-    <div class="skills reveal" id="skills"></div>
+    <div class="scroll-hint">scroll to explore</div>
   </section>
 
-  <section id="contact" class="section contact">
-    <h2 class="reveal">Let's work together</h2>
-    <p class="reveal lead">Open to freelance projects and junior UI/UX roles.</p>
-    <div class="links reveal" id="links"></div>
+  <section id="layers" class="layers">
+    <p class="kicker">Design in layers</p>
+    <h2 class="huge">EVERY SCREEN<br/>HAS <em>LAYERS.</em></h2>
+    <p class="body">Research, structure, visuals and motion. I build each layer on its own, then stack them into one interface that feels simple to use. Scroll and watch the screen come apart.</p>
+    <div class="stats">
+      <div class="cell"><b data-n="3" data-pre="#">0</b><span>place, UXAWY competition</span></div>
+      <div class="cell"><b data-n="2">0</b><span>case studies live</span></div>
+      <div class="cell"><b data-n="2">0</b><span>languages, EN and AR</span></div>
+      <div class="cell"><b>RTL</b><span>mirrored layouts</span></div>
+    </div>
   </section>
-  <footer>© <span id="year"></span> Ahmed Salah</footer>
+
+  <section id="mirror" class="mirror">
+    <p class="kicker">Arabic RTL</p>
+    <h2 class="big">One interface, <em>two directions.</em></h2>
+    <p class="body center">Not a translation. Layout, icons and reading order flip with the language. Try it.</p>
+    <div class="demo">
+      <div class="phone-ui" id="phone-ui">
+        <div class="pu-top"><span id="pu-hello">Welcome back</span><i class="pu-dot"></i></div>
+        <div class="pu-search" id="pu-search">Search products</div>
+        <div class="pu-hero"><b id="pu-offer">Weekend offers</b><small id="pu-sub">Up to 30% off</small></div>
+        <div class="pu-row"><span class="pu-ic"></span><div><b id="pu-r1">Fresh produce</b><small id="pu-r1s">12 items</small></div><em>›</em></div>
+        <div class="pu-row"><span class="pu-ic"></span><div><b id="pu-r2">Bakery</b><small id="pu-r2s">8 items</small></div><em>›</em></div>
+        <div class="pu-tabs"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <button class="btn" id="flip" type="button">Switch to Arabic ⇄</button>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <p class="kicker">Selected work</p>
+    <h2 class="big">Projects</h2>
+    <div class="cards" id="projects"></div>
+  </section>
+
+  <section id="process" class="process">
+    <p class="kicker">Process / Delivery</p>
+    <h2 class="huge wide">IDEAS <span class="arrow">→</span> SCREENS</h2>
+    <div class="steps" id="steps"></div>
+    <h3 class="sk-title">Skills &amp; Tools</h3><div class="sk-line"></div>
+    <div class="skills" id="skills"></div>
+    <div class="services" id="services"></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <p class="kicker">Say hello</p>
+    <h2 class="huge">LET'S BUILD<br/>SOMETHING <em>USEFUL.</em></h2>
+    <p class="body center">Open for freelance projects and junior UI/UX roles.</p>
+    <div class="cta center-cta" id="links"></div>
+    <footer>© <span id="year"></span> Ahmed Salah</footer>
+  </section>
 </main>
 
-<div class="modal" id="modal" hidden>
-  <div class="sheet"><button class="close" id="close" aria-label="Close">×</button><div id="modal-body"></div></div>
-</div>
+<div class="modal" id="modal" hidden><div class="sheet"><button class="close" id="close" aria-label="Close">×</button><div id="modal-body"></div></div></div>
 </body>
 </html>
